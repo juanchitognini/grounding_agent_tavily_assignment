@@ -1,4 +1,4 @@
-# Grounding Layer for Real-Time Conversational Agents
+# Grounding Layer for Real-Time Conversational Agents with Tavily
 
 ## The problem
 
