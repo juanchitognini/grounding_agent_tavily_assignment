@@ -1,4 +1,4 @@
-# Grounding Layer for Real-Time Conversational Agents
+# Grounding Layer for Real-Time Conversational Agents with Tavily
 
 A LangGraph pipeline that decides, per query, whether an agent can answer instantly from the LLM's knowledge or needs a web search first — and masks the search latency with a spoken filler so the conversation never goes silent.
 
