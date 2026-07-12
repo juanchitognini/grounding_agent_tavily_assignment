@@ -1,0 +1,7 @@
+.env
+grounding_agent.log
+__pycache__/
+.venv/
+.pytest_cache/
+.DS_Store
+benchmarks/tavily_benchmark_results.jsonl

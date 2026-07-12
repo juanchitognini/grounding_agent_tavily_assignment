@@ -1,0 +1,7 @@
+langchain-nebius>=0.1.0
+langchain-tavily>=0.2.0
+langgraph>=0.2.0
+langsmith>=0.1.0
+pydantic>=2.0.0
+python-dotenv>=1.0.0
+pytest>=8.0.0
