@@ -26,7 +26,7 @@ A session in `chat.py` — timestamps are seconds from submitting the query. Ins
 ## Quickstart
 
 ```bash
-git clone https://github.com/chijuanto/grounding_agent_tavily_assignment.git
+git clone https://github.com/juanchitognini/grounding_agent_tavily_assignment.git
 cd grounding_agent_tavily_assignment
 python3 -m venv .venv
 source .venv/bin/activate

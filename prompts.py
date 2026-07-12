@@ -208,6 +208,9 @@ needs_search = true when:
   measured to this day ("most ever", "richest", "biggest", "current holder").
   These feel like stable facts but can change at any moment, and your knowledge
   of them may already be outdated.
+- The query is compound and ANY part of it is volatile or time-sensitive -
+  needs_search is true even if the other parts are stable knowledge. Write
+  search_query to cover the volatile part; the response builder handles the rest.
 - An outdated answer could mislead the user even if it sounds plausible
 
 stakes = high when a wrong answer could cause real harm: financial, medical, legal,
@@ -272,6 +275,10 @@ Query: "is the L train running normally?"
 <example>
 Query: "what's the price of gold today?"
 {"needs_search": true, "stakes": "high", "search_depth": "basic", "time_range": null, "search_query": "current gold price"}
+</example>
+<example>
+Query: "what are AMD and Nvidia trading at? also, who was the first president of the United States?"
+{"needs_search": true, "stakes": "high", "search_depth": "basic", "time_range": null, "search_query": "AMD Nvidia stock price"}
 </example>
 <example>
 Query: "who is the richest person in the world?"
