@@ -67,10 +67,6 @@ Every node has an explicit failure fallback. If classification fails, the fallba
 
 The system is LangSmith-traced end to end: each node's inputs, outputs, and timings, the exact Tavily parameters sent, and a fallback tag with a reason on any degraded turn. A warnings-only log covers the same offline. The observability paid for itself immediately: it surfaced an intermittent "no results" failure that had survived three debugging rounds (the langchain-tavily wrapper returns a suggestion string rather than an empty dict when a search finds nothing, which strict parsing treated as an error, silently bypassing the retry), and watching the Tavily params across failing turns is what produced the classify rule separating live facts from news.
 
-![Trace of a search-path turn: four nodes, timings, per-node models](docs/trace-tree.png)
-
-![The gate's parameters arriving at the Tavily call](docs/web-search-metadata.png)
-
 ## Latency
 
 Against the starter agent, same 10 queries, 3 runs each:
